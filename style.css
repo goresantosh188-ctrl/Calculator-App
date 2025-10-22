@@ -1,0 +1,51 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid;
+  min-height: 620px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: #202124;
+  border-radius: 15px;
+  padding: 20px;
+  scale: 1.1;
+}
+
+button {
+  border: none;
+  padding: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #525357;
+  color: white;
+  margin: 5px;
+  scale: 1.2;
+}
+
+.display {
+  background-color: lightgrey;
+  text-align: right;
+  font-size: 3em;
+}
+
+.ops {
+  background-color: orange;
+  font-size: 1em;
+}
+
+.calc-buttons {
+  display: flex;
+  flex-direction: column;
+}
+
+.double {
+  width: 88px;
+  border-radius: 30px;
+  margin: 8px;
+}
